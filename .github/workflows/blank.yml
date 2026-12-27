@@ -13,4 +13,10 @@ jobs:
 
       - name: second print
         run: echo "second job"
+
+  second-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name:  printing second job
+        run: echo "third job print"
     
