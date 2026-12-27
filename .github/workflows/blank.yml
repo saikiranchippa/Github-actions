@@ -1,0 +1,16 @@
+# simple workflow
+name: first-workflow
+
+on: 
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: print simple job
+        run: echo "my first job"
+
+      - name: second print
+        run: echo "second job"
+    
